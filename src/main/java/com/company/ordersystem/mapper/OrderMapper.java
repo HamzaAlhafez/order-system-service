@@ -5,7 +5,10 @@ import com.company.ordersystem.dto.response.OrderResponse;
 import com.company.ordersystem.entity.Customer;
 import com.company.ordersystem.entity.Order;
 import com.company.ordersystem.enums.OrderStatus;
+import org.springframework.stereotype.Component;
 
+
+@Component
 public class OrderMapper {
     public Order toEntity(CreateOrderRequest request, Customer customer) {
         return Order.builder()
