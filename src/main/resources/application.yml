@@ -5,7 +5,7 @@ spring:
   application:
     name: order-system-service
   datasource:
-    url: jdbc:mysql://localhost:3309/order_system_db?createDatabaseIfNotExist=true&sslMode=REQUIRED&serverTimezone=UTC
+    url: jdbc:mysql://localhost:3309/order_system_db?createDatabaseIfNotExist=true&sslMode=DISABLED&allowPublicKeyRetrieval=true&serverTimezone=UTC
     username: root
     password: ""
     driver-class-name: com.mysql.cj.jdbc.Driver
